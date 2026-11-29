@@ -7,7 +7,7 @@ modId = "otherworldfreemending"
 version = "${file.jarVersion}"
 displayName = "Otherworld Free Mending"
 displayTest = "IGNORE_ALL_VERSION"
-description = "Allows every class to use Mending in Otherworld."
+description = "Allows every class to use Mending and Sharpness in Otherworld."
 
 [[dependencies.otherworldfreemending]]
 modId = "minecraft"

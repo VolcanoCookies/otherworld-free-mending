@@ -4,7 +4,7 @@ plugins {
 
 version = providers.environmentVariable('CI_COMMIT_TAG')
         .map { it.replaceAll(/[^a-zA-Z0-9._+-]/, '-') }
-        .getOrElse('0.0.2')
+        .getOrElse('0.0.3')
 
 repositories {
     maven {
